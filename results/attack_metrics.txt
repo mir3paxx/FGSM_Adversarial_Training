@@ -1,0 +1,5 @@
+Epsilon: 0.00	Accuracy: 98.57%
+Epsilon: 0.01	Accuracy: 97.78%
+Epsilon: 0.05	Accuracy: 90.66%
+Epsilon: 0.10	Accuracy: 71.16%
+Epsilon: 0.20	Accuracy: 23.74%
